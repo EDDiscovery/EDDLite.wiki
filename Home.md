@@ -1,3 +1,37 @@
-Welcome to the EDDLite wiki!
+# Current Version
 
-To be filled in!
+New! Check out our [[Youtube Videos|https://www.youtube.com/channel/UC6CMbualdRleR47ocYPnokg]] series for help on using EDD. More videos to come!
+
+To get the latest release, click on [[Download the latest version|https://github.com/EDDiscovery/EDDLite/releases/latest]] and scroll down to the bottom of the page, and download the .exe installer version.
+
+See [[Release Notes|https://github.com/EDDiscovery/EDDLite/releases]] for the release history. 
+
+# EDDLite - What is it?
+
+You play Elite Dangerous and have heard of EDDLite (or EDDiscovery) - and ended up here.  So what _is_ it?  
+  
+In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. It shows you a log of events, shows you a precise of your current situation, and it allows you to upload this data to Inara, EDSM, EDDN, IGAU sites automatically to keep them updated with your exploits.  It also allows you to go directly to Corolis or ED Shipyard with your current ship build.
+
+EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.
+
+EDDLite works on the PC.  Unfortunately Frontier does not or cannot support the API required on XBOX or PS4 to output journal entries to the PC for us to use. 
+
+# Usage
+
+Download and install the .exe - run it.  It will scan your journal folder and show you the commander data
+
+![](https://i.imgur.com/dxVwvP4.png)
+
+The main user interface consists of:
+
+# Commanders list
+
+List of all commanders found on your PC. Double click on a commander to edit their data and enter the information that Inara/EDSM etc need.
+
+# Status area
+
+Current status of your commander
+
+# Log Area
+
+Showing you events as they occur from EDD.
