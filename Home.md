@@ -20,7 +20,7 @@ It allows you to upload this data to the following sites automatically to keep t
 
 It also allows you to go directly to Corolis or ED Shipyard with your current ship build.
 
-It has a screen shot converter to allow the .bmp files to be converted to other formats automatically.
+It has a [[screen shot converter|Screenshots]] to allow the .bmp files to be converted to other formats automatically.
 
 EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.  It also used much less memory since it has a lot less features. Data storage is less than 1MB on your C drive.
 
@@ -48,7 +48,7 @@ Showing you events as they occur from EDD.
 
 # ScreenShot
 
-Use the Config menu to configure the screenshot system.
+Use the Config menu Screen Shot Converter to configure the [[screenshot system|Screenshots]] system.
 
 # Other Features
 
