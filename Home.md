@@ -12,7 +12,7 @@ You play Elite Dangerous and have heard of EDDLite (or EDDiscovery) - and ended 
   
 In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. It shows you a log of events, shows you a precise of your current situation, and it allows you to upload this data to Inara, EDSM, EDDN, IGAU sites automatically to keep them updated with your exploits.  It also allows you to go directly to Corolis or ED Shipyard with your current ship build.
 
-EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.
+EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.  It also used much less memory since it has a lot less features. Data storage is less than 1MB on your C drive.
 
 EDDLite works on the PC.  Unfortunately Frontier does not or cannot support the API required on XBOX or PS4 to output journal entries to the PC for us to use. 
 
@@ -35,3 +35,7 @@ Current status of your commander
 # Log Area
 
 Showing you events as they occur from EDD.
+
+# Other Features
+
+EDDLite supports DLL plugins - more on that to come.
