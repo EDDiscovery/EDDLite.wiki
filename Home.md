@@ -50,6 +50,16 @@ Showing you events as they occur from EDD.
 
 Use the Config menu Screen Shot Converter to configure the [[screenshot system|Screenshots]] system.
 
+# View Menu
+
+This allows you to:
+
+* Toggle on or off showing the commander list
+
+* Toggle showing the UTC Time on the display
+
+* Select a different presentation theme for the program
+
 # Other Features
 
 EDDLite supports DLL plugins - more on that to come.
