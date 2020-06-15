@@ -26,7 +26,7 @@ The main user interface consists of:
 
 # Commanders list
 
-List of all commanders found on your PC. Double click on a commander to edit their data and enter the information that Inara/EDSM etc need.
+List of all commanders found on your PC. [[Double click on a commander|Commanders Settings]] to edit their data and enter the information that Inara/EDSM etc need.
 
 # Status area
 
