@@ -10,7 +10,17 @@ See [[Release Notes|https://github.com/EDDiscovery/EDDLite/releases]] for the re
 
 You play Elite Dangerous and have heard of EDDLite (or EDDiscovery) - and ended up here.  So what _is_ it?  
   
-In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. It shows you a log of events, shows you a precise of your current situation, and it allows you to upload this data to Inara, EDSM, EDDN, IGAU sites automatically to keep them updated with your exploits.  It also allows you to go directly to Corolis or ED Shipyard with your current ship build.
+In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. It shows you a log of events, shows you a precise of your current situation.
+
+It allows you to upload this data to the following sites automatically to keep them updated with your exploits
+* Inara
+* EDSM
+* EDDN
+* IGAU 
+
+It also allows you to go directly to Corolis or ED Shipyard with your current ship build.
+
+It has a screen shot converter to allow the .bmp files to be converted to other formats automatically.
 
 EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.  It also used much less memory since it has a lot less features. Data storage is less than 1MB on your C drive.
 
@@ -35,6 +45,10 @@ Current status of your commander
 # Log Area
 
 Showing you events as they occur from EDD.
+
+# ScreenShot
+
+Use the Config menu to configure the screenshot system.
 
 # Other Features
 
