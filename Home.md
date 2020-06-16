@@ -34,17 +34,19 @@ Download and install the .exe - run it.  It will scan your journal folder and sh
 
 The main user interface consists of:
 
-# Commanders list
+* Commanders list
 
 List of all commanders found on your PC. [[Double click on a commander|Commanders Settings]] to edit their data and enter the information that Inara/EDSM etc need.
 
-# Status area
+* Status area
 
 Current status of your commander
 
-# Log Area
+* Log Area
 
 Showing you events as they occur from EDD.
+
+The three areas relative sizes can be adjusted by hovering over the split between them and dragging the resizer.
 
 # ScreenShot
 
@@ -53,8 +55,6 @@ Use the Config menu Screen Shot Converter to configure the [[screenshot system|S
 # View Menu
 
 This allows you to:
-
-* Toggle on or off showing the commander list
 
 * Toggle showing the UTC Time on the display
 
