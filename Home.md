@@ -18,11 +18,15 @@ It allows you to upload this data to the following sites automatically to keep t
 * EDDN
 * IGAU 
 
-It also allows you to go directly to Corolis or ED Shipyard with your current ship build.
+It also allows you to go directly to the relevant page on EDSM, Inara, EDDB, Spansh for your system and location.  You can go directly to Corolis or ED Shipyard with your current ship build.
 
 It has a [[screen shot converter|Screenshots]] to allow the .bmp files to be converted to other formats automatically.
 
-EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.  It also used much less memory since it has a lot less features. Data storage is less than 1MB on your C drive.
+EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technology but provides a simpler and smaller solution for commanders wishing to have just these features available.  It also used much less memory since it has a lot less features:
+
+* Data storage is less than 1MB on your C drive.
+* Memory use is <50MB
+* Does not store user logs or star data on your disk so it has low disk usage - perfect for your HDDs.
 
 EDDLite works on the PC.  Unfortunately Frontier does not or cannot support the API required on XBOX or PS4 to output journal entries to the PC for us to use. 
 
@@ -30,7 +34,7 @@ EDDLite works on the PC.  Unfortunately Frontier does not or cannot support the 
 
 Download and install the .exe - run it.  It will scan your journal folder and show you the commander data
 
-![](https://i.imgur.com/dxVwvP4.png)
+![](https://i.imgur.com/c6usk25.png)
 
 The main user interface consists of:
 
