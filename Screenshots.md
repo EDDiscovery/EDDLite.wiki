@@ -6,22 +6,22 @@ To enable or disable auto convert, use the Config | Screen Shot Capture | Enable
 
 The master options are directly on the setting page, available via Config | Screen Shots Capture | Configure:
 
-![Configure Screenshots](https://i.imgur.com/0UXBx28.png)
+![Configure Screenshots](https://i.imgur.com/N8YYKb9.png)
 
 
 Here you can set:
+
+* Enable or disable screenshot conversion
 
 * ED/Steam Screenshot folder: Set this to the correct folder. See below.
 
 * Scan For: What files to scan for. Select BMP for ED launcher/ED, JPG/PNG (as selected by steam).
 
-* Remove original image after conversion: Select to delete the original screenshot (do not use for steam).
+* Configure what happens to the original image after conversion: Select to leave, delete or move. Use the Browse button to determine the move location.
 
 * Store Converted Pictures: Where to put the files after conversion.
 
 * Save As: What format to put the files in (note BMP cannot be used if the converted pictures folder is the same as ED screenshot folder)
-
-* Copy to clipboard: Copy the image directly to the clipboard, so you can paste it into other programs
 
 * In Sub Folder: Option to store the file in a subfolder of store converted pictures, which different naming schemes.
 
@@ -29,7 +29,9 @@ Here you can set:
 
 * Mark High Resolution Files: Add a marker to show in the filename its Hi Res (ED Screenshots only)
 
-* Crop Image (and the settings): Cut the image to these specification.
+* Copy to clipboard: Configure to not to copy, to copy the master or Image 1 or Image 2 to the clipboard.
+
+* Crop/Resize Image (and the settings): Cut the image to these specification.  Two sets of crops/resizes are available.
 
 ## To select scanning for BMPs from Elite Dangerous F10 button
 
