@@ -30,11 +30,13 @@ EDDLite is Elite Dangerous Discovery little brother - it builds on EDD technolog
 
 EDDLite works on the PC.  Unfortunately Frontier does not or cannot support the API required on XBOX or PS4 to output journal entries to the PC for us to use. 
 
+EDD also support EDMC Plugin integration, go to [[EDD-EDMC|https://github.com/EDDiscovery/EDD-EDMC]] for details.
+
 # Usage
 
 Download and install the .exe - run it.  It will scan your journal folder and show you the commander data
 
-![](https://i.imgur.com/c6usk25.png)
+![](https://i.imgur.com/Z5XRBOv.png)
 
 The main user interface consists of:
 
