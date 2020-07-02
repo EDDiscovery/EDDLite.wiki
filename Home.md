@@ -49,24 +49,28 @@ List of all commanders found on your PC. [[Double click on a commander|Commander
 
 Current status of your commander
 
+* Screenshot area
+
+Shows current screenshot.
+
 * Log Area
 
 Showing you events as they occur from EDD.
 
-The three areas relative sizes can be adjusted by hovering over the split between them and dragging the resizer.
+The areas relative sizes can be adjusted by hovering over the split between them and dragging the resizer.  This allows you to hide the area completely, or change their relative proportions.
 
-# ScreenShot
+# Config Menu
 
 Use the Config menu Screen Shot Converter to configure the [[screenshot system|Screenshots]] system.
+
+You can also configure time representation: Game time, UTC or local.
+
+You can also clear all DLL permissions to reset the list of allowed or disallowed DLLs.
 
 # View Menu
 
 This allows you to:
 
-* Toggle showing the UTC Time on the display
+* Toggle showing the Game Time on the display
 
 * Select a different presentation theme for the program
-
-# Other Features
-
-EDDLite supports DLL plugins - more on that to come.
